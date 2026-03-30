@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="passport.jpg">
+</head>
+<body>
+    <main>
+  
+        <!-- Header & Navigation -->
+        <header class="header">
+            <div class="container">
+                <h1 class="logo">AFEEZ YAYA</h1>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#about">ABOUT ME</a></li>
+                        <li><a href="#skills">SKILLS</a></li>
+                        <li><a href="#projects">PROJECTS</a></li>
+                        <li><a href="#contact">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Hello, I'm Afeez Yaya</h1>
+                    <p>A Full-Stack Developer focused on building responsive and scalable web applications with modern technologies, clean code, and problem-solving expertise.</p>
+                </div>
+                <div class="hero-image">
+                    <img src="passport.jpg" alt="Afeez Yaya profile picture">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-grid">
+                    <article class="about-card">
+                        <h3>About Me</h3>
+                        <p>Passionate Full-Stack Developer skilled in React, Node.js, Express, and MongoDB. I create seamless experiences from frontend to backend, turning ideas into real-world solutions with clean and efficient code.</p>
+                    </article>
+                    <article class="about-card">
+                        <h3>Performance</h3>
+                        <p>I deliver clean, efficient, and scalable code with excellent user experience. Strong problem-solving abilities, quick debugging, and deadline-driven development.</p>
+                    </article>
+                    <article class="about-card">
+                        <h3>Responsiveness</h3>
+                        <p>Fully responsive applications across mobile, tablet, and desktop. Focus on performance, accessibility, and clean UI for consistent user experience.</p>
+                    </article>
+                    <article class="about-card">
+                        <h3>Clean Code</h3>
+                        <p>Writing readable, well-structured code following best practices. Meaningful naming conventions and proper documentation for better collaboration.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="container">
+                <h2>Technical Skills</h2>
+                <div class="skills-content">
+                    <div class="skill-category">
+                        <h3>Front-End</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Back-End</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">Express.js</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <h2>My Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <h3>Report Generator</h3>
+                        <img src="Screenshot 2026-03-24 144553.png" alt="Report Generator project">
+                        <p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+                    </article>
+                    <article class="project-card">
+                        <h3>Form Validation</h3>
+                        <img src="Screenshot 2026-03-25 105502.png" alt="Form Validation project">
+                        <p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+                    </article>
+                    <article class="project-card">
+                        <h3>Profile Card</h3>
+                        <img src="Screenshot 2026-03-24 162900.png" alt="Profile Card project">
+                        <p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+                    </article>
+                </div>
+                <div class="projects-cta">
+                    <a href="https://github.com/hoppym123" class="btn btn-primary">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <form action="https://formspree.io/f/mlgorqej" method="post" class="form">
+<label for="email">Email
+    <input type="email" name="email" id="email" placeholder="Enter Your email" required class="input">
+
+</label>
+<label for="text">
+    Your Discussion
+    <textarea name="text" id="text" class="textArea" placeholder="Enter Your Discussion Here"></textarea>
+</label>
+<button id="btn" class="btn">Email Me</button>
+
+
+
+
+
+
+                </form>
+                <button id="resetBtn" class="resetBtn">reset</button>
+                <p>Feel free to reach out for any inquiries or collaboration opportunities.</p>
+            
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+            <p>&copy;<span id="year"></span> Afeez Yaya. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/hoppym123" target="_blank">GitHub</a>
+                <a href="https://wa.me/23409014592261" target="_blank">WhatsApp</a>
+                <a href="https://twitter.com/yaya_afeez" target="_blank">Twitter</a> 
+            </div>
+            </div>
+
+
+            <!--scroll to top button-->
+            <button id="scrollToTopBtn" class="scrollToTopBtn">Scroll to Top </button>
+        </footer>
+
+        
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
