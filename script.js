@@ -1,50 +1,16 @@
-// Contact form reset functionality
-const resetBtn = document.getElementById('resetBtn');
-const text = document.getElementById('text');
-const email = document.getElementById('email');
+const Year = document.getElementById('year');
 const scrollToTopBtn = document.getElementById('scrollToTopBtn');
-// Add event listener to the reset button
-resetBtn.addEventListener('click', () => {
-    text.value = '';
+const email= document.getElementById('email');
+const text = document.getElementById('text');
+const resetBtn = document.getElementById('resetBtn'); 
+const themeToggle = document.getElementById('themeToggle'); 
+const themeIcon = document.getElementById('themeIcon');
+
+//form reset
+resetBtn.addEventListener('click',()=>{
     email.value = '';
+    text.value = '';
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -58,4 +24,14 @@ scrollToTopBtn.addEventListener("click" ,()=>{
         top: 0,
         behavior: "smooth"
     });
-})
+});
+// toggle theme
+themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-theme');
+    // Update the icon based on the current theme
+    if(document.body.classList.contains('dark-theme')){
+        themeIcon.textContent = '☀️'; // sun icon for dark mode
+    } else {
+        themeIcon.textContent = '🌙'; // moon icon for light mode
+    }
+});

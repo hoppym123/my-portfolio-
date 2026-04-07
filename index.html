@@ -6,8 +6,9 @@
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="passport.jpg">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
-<body>
+<body id="mainBody" class="backGroundChange">
     <main>
   
         <!-- Header & Navigation -->
@@ -22,12 +23,15 @@
                         <li><a href="#projects">PROJECTS</a></li>
                         <li><a href="#contact">CONTACT</a></li>
                     </ul>
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon" id="themeIcon">🌙</span>
+                    </button>
                 </nav>
             </div>
         </header>
 
         <!-- Hero Section -->
-        <section class="hero" id="home">
+        <section class="hero" id="home" data-aos="fade-up">
             <div class="container">
                 <div class="hero-content">
                     <h1>Hello, I'm Afeez Yaya</h1>
@@ -40,7 +44,7 @@
         </section>
 
         <!-- About Section -->
-        <section class="about" id="about">
+        <section class="about" id="about" data-aos="zoom-in">
             <div class="container">
                 <h2>About Me</h2>
                 <div class="about-grid">
@@ -65,7 +69,7 @@
         </section>
 
         <!-- Skills Section -->
-        <section class="skills" id="skills">
+        <section class="skills" id="skills" data-aos="zoom-in">
             <div class="container">
                 <h2>Technical Skills</h2>
                 <div class="skills-content">
@@ -92,7 +96,7 @@
         </section>
 
         <!-- Projects Section -->
-        <section class="projects" id="projects">
+        <section class="projects" id="projects" data-aos="fade-up">
             <div class="container">
                 <h2>My Projects</h2>
                 <div class="projects-grid">
@@ -113,7 +117,7 @@
                     </article>
                 </div>
                 <div class="projects-cta">
-                    <a href="https://github.com/hoppym123" class="btn btn-primary">View All Projects</a>
+                    <a href="https://github.com/hoppym123" class="btn btn-primary" class="btns">View All Projects</a>
                 </div>
             </div>
         </section>
@@ -124,7 +128,7 @@
 
 
         <!-- Contact Section -->
-        <section class="contact" id="contact">
+        <section class="contact" id="contact" data-aos="fade-up">
             <div class="container">
                 <h2>Contact Me</h2>
                 <form action="https://formspree.io/f/mlgorqej" method="post" class="form">
@@ -136,7 +140,7 @@
     Your Discussion
     <textarea name="text" id="text" class="textArea" placeholder="Enter Your Discussion Here"></textarea>
 </label>
-<button id="btn" class="btn">Email Me</button>
+<button id="btn" class="btn" class="btns">Email Me</button>
 
 
 
@@ -144,7 +148,7 @@
 
 
                 </form>
-                <button id="resetBtn" class="resetBtn">reset</button>
+                <button id="resetBtn" class="resetBtn" class="btns">Reset</button>
                 <p>Feel free to reach out for any inquiries or collaboration opportunities.</p>
             
             </div>
@@ -156,21 +160,32 @@
             <div class="container">
             <p>&copy;<span id="year"></span> Afeez Yaya. All rights reserved.</p>
             <div class="social-links">
-                <a href="https://github.com/hoppym123" target="_blank">GitHub</a>
-                <a href="https://wa.me/23409014592261" target="_blank">WhatsApp</a>
-                <a href="https://twitter.com/yaya_afeez" target="_blank">Twitter</a> 
+                <a href="https://github.com/hoppym123" target="_blank"><img src="270798.png" alt="GitHub"></a>
+                <a href="https://wa.me/23409014592261" target="_blank"><img src="4102940.png" alt="WhatsApp"></a>
+                <a href="https://twitter.com/yaya_afeez" target="_blank"><img src="san-francisco-california-united-states-600w-2336470657.webp" alt="Twitter"></a>
             </div>
             </div>
 
 
             <!--scroll to top button-->
-            <button id="scrollToTopBtn" class="scrollToTopBtn">Scroll to Top </button>
+        <button id="scrollToTopBtn" class="scrollToTopBtn" class="btns">Top</button>
+    
         </footer>
+
+
+
+
 
         
 
 
-
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+      duration: 1000, // how long the animation lasts (1 second)
+      once: true,     // whether animation should happen only once - while scrolling down
+  });
+</script>
     <script src="script.js"></script>
 
 </body>
