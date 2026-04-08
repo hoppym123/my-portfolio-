@@ -788,23 +788,23 @@ ul {
 }
 
 .social-links img {
-  width        : 28px;
-  height       : 28px;
+  width        : 30px;
+  height       : 30px;
   object-fit   : contain;
   border-radius: var(--radius-sm);
-  filter       : brightness(0) invert(1);
-  opacity      : 0.85;
+  
 }
 
 /* Scroll-to-top */
 .scroll-top-btn {
   position     : fixed;
   bottom       : 2rem;
+  margin-right: 1.5rem;
   right        : 1.5rem;
   background   : var(--grad-primary);
   color        : var(--c-white);
   border       : 2px solid rgba(255,255,255,0.25);
-  padding      : 0.5rem 0.9rem;
+  padding      : 0.5rem 0.5rem;
   border-radius: var(--radius-pill);
   font-size    : 0.82rem;
   font-weight  : 600;
@@ -828,7 +828,10 @@ ul {
   box-shadow: var(--shadow-lg);
   transform : translateY(-3px);
 }
-.scroll-top-btn:active { transform: translateY(0); }
+.scroll-top-btn:active { transform: translateY(0);
+  position: fixed; 
+
+}
 
 
 /* ═══════════════════════════════════════════════
@@ -853,6 +856,10 @@ body.dark-theme .project-card {
 
 body.dark-theme .about-card p {
   color: var(--text-secondary);
+}
+body.dark-theme .header,
+body.dark-theme .contact{
+background-color: var(--text-primary); 
 }
 
 
@@ -957,4 +964,4 @@ body.dark-theme .about-card p {
     opacity  : 1 !important;
     transform: none !important;
   }
-}
+} 
